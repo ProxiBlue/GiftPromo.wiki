@@ -1,4 +1,4 @@
-#Common Issues
+# Common Issues
 
 ## Gifts are removed from checkout/cart after just been added by a rule:
 
